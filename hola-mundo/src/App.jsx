@@ -7,7 +7,7 @@ function Navbar() {
       <div className="logo">Glow Beauty</div>
       <ul className="nav-links">
         <li>Inicio</li>
-        <li>Acerca de</li>
+        <li>Acerca de nosotros</li>
       </ul>
     </nav>
   );
@@ -33,7 +33,7 @@ function SecondSection() {
         <p><strong>3. Sellar:</strong> Polvos en zona T ☁️</p>
         <p><strong>4. Color:</strong> Rubor e iluminador 🌸</p>
         <p><strong>5. Fix:</strong> Spray fijador 🌬️</p>
-      
+      <p>Contenido adicional estructurado de forma independiente.</p>
     </section>
   );
 }
